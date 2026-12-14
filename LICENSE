@@ -1,42 +1,61 @@
-PROPRIETARY ALL RIGHTS RESERVED LICENSE — NO LICENSE GRANTED
+PROPRIETARY TEMPORARY PERSONAL-USE-ONLY LICENSE (REVOCABLE)
 Copyright (c) 2026 Tzadikvtovlo (JBLWaveBeam). All Rights Reserved.
 
-1. SCOPE AND NO LICENSE GRANTED (TZADIKVTOVLO WORK)
+1. SCOPE AND PROHIBITIONS (TZADIKVTOVLO WORK)
 All rights, title, and interest in and to all modifications, additions, Windows
 adaptations, Rust/build adjustments, documentation, compiled executables, and the
-JBLWaveBeam project as a whole ("Tzadikvtovlo Work") are owned exclusively by
-Tzadikvtovlo.
+JBLWaveBeam project as a whole ("Tzadikvtovlo Work") remain the exclusive property
+of Tzadikvtovlo.
+With respect to the Tzadikvtovlo Work, no permission or license is granted to:
+- Copy, clone, duplicate, fork for redistribution, mirror, scrape, or reproduce;
+- Modify, edit, adapt, translate, reverse-engineer, decompile, disassemble, or
+  create derivative works, or use it for AI/ML training or evaluation;
+- Redistribute, republish, sublicense, sell, rent, lend, share, or publicly
+  deploy/host any copy in original or modified form.
 
-NO license, right, or permission of any kind — express or implied — is granted to any
-person or entity with respect to the Tzadikvtovlo Work. Without explicit prior written
-authorization signed by Tzadikvtovlo, you are STRICTLY PROHIBITED from:
-- Using, running, executing, installing, or deploying the Tzadikvtovlo Work (including
-  for private or personal use);
-- Copying, cloning, downloading, mirroring, scraping, or reproducing the Tzadikvtovlo
-  Work in whole or in part;
-- Modifying, editing, adapting, translating, reverse-engineering, decompiling,
-  disassembling, or creating derivative works based on the Tzadikvtovlo Work;
-- Redistributing, republishing, sharing, sublicensing, selling, renting, lending, or
-  hosting the Tzadikvtovlo Work on any platform or repository;
-- Using the Tzadikvtovlo Work or any portion thereof for data mining, text mining, or
-  training, fine-tuning, or evaluating any AI or machine learning model.
+2. TEMPORARY AND REVOCABLE PRIVATE PERSONAL USE ONLY ("AS-IS")
+Subject strictly to these terms, end users are granted only a limited,
+non-exclusive, non-transferable, non-commercial, TEMPORARY, and REVOCABLE
+permission to use the Tzadikvtovlo Work solely for their own private, personal
+use, strictly in its current existing form ("AS-IS"), with no right to modify or
+adapt it. Any commercial, business, organizational, or public use is strictly
+prohibited without explicit prior written authorization signed by Tzadikvtovlo.
 
-2. DISCLAIMER
-THIS WORK IS PROVIDED WITH NO WARRANTY OR SUPPORT OF ANY KIND. IN NO EVENT SHALL THE
-COPYRIGHT OWNER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING OUT OF
-OR IN CONNECTION WITH THIS WORK.
+3. RIGHT TO REVOKE OR PROHIBIT USE AT ANY TIME (INCLUDING EXISTING COPIES)
+This temporary personal-use permission is NOT permanent, confers NO vested or
+irrevocable rights, and remains valid ONLY for as long as Tzadikvtovlo has not
+changed, restricted, or revoked this license. Tzadikvtovlo reserves the sole,
+absolute, and unrestricted right to change the status of this project, restrict,
+or completely REVOKE this permission and prohibit all use at any time, for any
+reason or no reason, without prior notice. Upon any change, restriction, or
+revocation by Tzadikvtovlo, all permission terminates immediately — including with
+respect to copies previously downloaded or installed — and all use must cease
+immediately.
+
+4. DISCLAIMER OF WARRANTY
+THE TZADIKVTOVLO WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OR SUPPORT OF ANY KIND.
+IN NO EVENT SHALL TZADIKVTOVLO BE LIABLE FOR ANY CLAIM, DAMAGES, OR LIABILITY.
 
 ================================================================================
 
-רישיון קנייני סגור — כל הזכויות שמורות (ללא מתן רשות שימוש כלל)
+רישיון שימוש פרטי זמני בלבד — ניתן לביטול בכל עת (כל הזכויות שמורות)
 זכויות יוצרים (c) 2026 Tzadikvtovlo (JBLWaveBeam). כל הזכויות שמורות.
 
-1. היקף ואי-מתן רישיון (עבודת Tzadikvtovlo)
-כל הזכויות, הבעלות והקניין הרוחני בכל ההתאמות, התוספות, קובצי התיעוד, קובצי
-ההרצה המקומפלים והפרויקט JBLWaveBeam בכללותו שייכים באופן בלעדי ל-Tzadikvtovlo.
-לא ניתנים בזאת כל רישיון, זכות או רשות שימוש מכל סוג שהוא לגבי חלקים אלה —
-לרבות לשימוש אישי, העתקה, שכפול, שינוי, הפצה, הנדסה לאחור או אימון מודלי AI —
-ללא אישור מפורש מראש ובכתב החתום על ידי Tzadikvtovlo.
+1. היקף ואיסורים (עבודת Tzadikvtovlo)
+כל הזכויות, הבעלות והקניין הרוחני בכל ההתאמות, התוספות, התיעוד, קובצי ההרצה
+המקומפלים והפרויקט JBLWaveBeam בכללותו שייכים באופן בלעדי ל-Tzadikvtovlo.
+לגבי חלקים אלה אסורים לחלוטין: שכפול, העתקה, שינוי, הנדסה לאחור, אימון AI,
+והפצה או אירוח מחדש בכל פלטפורמה.
+
+2. שימוש פרטי זמני בלבד במצב הקיים ("As-Is")
+ניתנת בזאת למשתמש הקצה הרשאה מוגבלת, אישית, פרטית, לא-מסחרית, זמנית והפיכה
+בלבד לשימוש בתוכנה אך ורק לצרכיו הפרטיים והאישיים במצבה הקיים ("As-Is"). כל
+שימוש מסחרי, עסקי, ארגוני או ציבורי אסור ללא אישור מפורש מראש ובכתב.
+
+3. זכות לשינוי וביטול מוחלט בכל עת (לרבות עותקים שכבר הורדו)
+הרשאה זו זמנית בלבד ואינה מקנה זכות קבועה. Tzadikvtovlo שומר לעצמו את הזכות
+הבלעדית לשנות בכל עת את הסטטוס, להגביל או לבטל כליל את הרשות ולאסור כל שימוש
+ללא הודעה מוקדמת — ומרגע הביטול תפוג ההרשאה מיד גם ביחס לעותקים שכבר הורדו.
 
 ================================================================================
 
